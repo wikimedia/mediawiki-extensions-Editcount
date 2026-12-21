@@ -1,10 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"editcount": "ترمیم ڳݨتری",
+	"editcount-desc": "ہک ݙتے ڳئے ورتݨ آلے دی [[Special:Editcount|سدھار ڳݨتری]] ݙکھیندے",
+	"editcount-before": "اے اوزار تہاکوں سارے ناں تھاواں وچ ہک ݙتے ڳئے ورتݨ آلے دی سدھار ڳݨتری ݙیکھݨ دی اجازت ݙیندے۔",
+	"editcount_username": "ورتݨ آلا:",
+	"editcount_submit": "جمع کرواؤ",
 	"editcount_namespace": "ناں جاہ",
 	"editcount_edits": "تبدیلیاں",
-	"editcount_percentage": "فیصدی"
+	"editcount_percentage": "فیصدی",
+	"editcount_total": "کل"
 }
